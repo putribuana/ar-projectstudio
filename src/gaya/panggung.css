@@ -1,0 +1,58 @@
+.panggung { position: absolute; inset: 0; outline: none; touch-action: none; cursor: grab; }
+.panggung:active { cursor: grabbing; }
+.kanvas { display: block; width: 100% !important; height: 100% !important; }
+
+/* Area layar */
+.hud { position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: 0; transition: opacity .4s; }
+[data-siap] .hud { opacity: 1; }
+.hud > * { pointer-events: auto; }
+.redup { transition: opacity .3s; }
+[data-tangan='1'] .redup:not(:hover, :focus-within), [data-tangan='2'] .redup:not(:hover, :focus-within) { opacity: .42; }
+
+.identitas { position: absolute; left: var(--tepi-kiri); top: var(--tepi-atas); max-width: min(23rem, 60vw); opacity: 0; transform: translateY(8px); transition: opacity .3s, transform .45s cubic-bezier(.2, .8, .2, 1); }
+.identitas.ada { opacity: 1; transform: none; }
+.identitas:not(.ada) { visibility: hidden; }
+.nama { font-size: clamp(2.5rem, 5.2vw, 4.5rem); line-height: .95; letter-spacing: -.02em; font-weight: 400; text-shadow: 0 0 28px color-mix(in srgb, var(--energi) 55%, transparent), 0 1px 12px rgb(7 11 20 / .8); }
+.gelar { margin: .45rem 0 .9rem; font-style: italic; text-shadow: 0 1px 8px var(--dasar), 0 0 2px var(--dasar); }
+.info { margin-top: .75rem; padding: 1rem 1.1rem; }
+.info dt { font-family: var(--judul); font-weight: 600; color: var(--energi); } .info dd + dt { margin-top: .6rem; }
+
+.status-alat { position: absolute; z-index: 7; right: var(--tepi-kanan); top: var(--tepi-atas); display: flex; gap: 8px; }
+.aksi { position: absolute; right: var(--tepi-kanan); bottom: var(--tepi-bawah); display: flex; gap: 8px; }
+.bar { position: absolute; left: var(--tepi-kiri); bottom: var(--tepi-bawah); width: min(24rem, calc(100vw - var(--tepi-kiri) - var(--tepi-kanan))); display: grid; gap: .6rem; justify-items: start; }
+.petunjuk { padding: .55rem .85rem; background: var(--panel); border-left: 2px solid var(--energi); font-size: 1.0625rem; }
+
+@media (min-width: 1360px) {
+  .bar { left: 50%; translate: -50% 0; justify-items: center; text-align: center; width: 24rem; }
+  .petunjuk { border-left: 0; border-bottom: 2px solid var(--energi); }
+}
+
+/* Penanda telapak */
+.lapisan-tangan { position: absolute; inset: 0; z-index: 3; pointer-events: none; overflow: hidden; }
+.penanda { position: absolute; left: -32px; top: -32px; width: 64px; height: 64px; opacity: 0; transition: opacity .2s; will-change: transform; }
+.penanda.ada { opacity: .9; }
+.penanda svg { width: 100%; height: 100%; rotate: -90deg; overflow: visible; transition: scale .15s; }
+.penanda circle { fill: none; stroke-width: 1.5; } .penanda .dasar { stroke: rgb(255 255 255 / .45); } .penanda .maju { stroke: var(--energi); stroke-width: 4; stroke-dasharray: 100; stroke-dashoffset: var(--maju, 100); }
+.penanda[data-bentuk='cubit'] svg { scale: .4; } .penanda[data-bentuk='kepal'] svg { scale: .68; }
+.penanda:is([data-peran='putar'], [data-peran='skala'], [data-peran='genggam']) .dasar { stroke: var(--energi); stroke-width: 5; }
+
+.tanpa-webgl { height: 100%; display: grid; place-content: center; justify-items: center; gap: 1.5rem; padding: 2rem; text-align: center; } .tanpa-webgl p { max-width: 45ch; }
+.galat { position: absolute; inset: auto 1rem 1rem; z-index: 9; padding: 1rem; background: #40121c; }
+
+@media (max-width: 900px), (orientation: portrait) {
+  .bar { bottom: calc(var(--tepi-bawah) + 56px); width: calc(100vw - var(--tepi-kiri) - var(--tepi-kanan)); }
+  .aksi { left: var(--tepi-kiri); justify-content: space-between; }
+  .identitas { top: calc(var(--tepi-atas) + 56px); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; } }
+
+/* Ponsel dimiringkan (landscape, tinggi layar kecil): ruang vertikal sempit, jadi tombol aksi menjadi kolom ikon di kanan,
+   judul mengecil, dan petunjuk duduk di sudut kiri bawah. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .identitas { top: var(--tepi-atas); max-width: min(20rem, 38vw); }
+  .nama { font-size: clamp(1.5rem, 7vh, 2.4rem); } .gelar { margin: .2rem 0 .5rem; font-size: .95rem; }
+  .status-alat { gap: 6px; }
+  .aksi { left: auto; right: var(--tepi-kanan); top: 50%; bottom: auto; translate: 0 -50%; flex-direction: column; gap: 6px; }
+  .bar { bottom: var(--tepi-bawah); width: min(22rem, calc(100vw - var(--tepi-kiri) - var(--tepi-kanan) - 72px)); }
+  .petunjuk { font-size: .95rem; padding: .45rem .7rem; }
+}

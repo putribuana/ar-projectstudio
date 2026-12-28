@@ -1,0 +1,36 @@
+{
+  "id": "loki",
+  "urutan": 18,
+  "nama": "Loki",
+  "gelar": {
+    "id": "Dewa Tipu Daya",
+    "en": "God of Mischief"
+  },
+  "tentang": {
+    "id": "Pangeran Asgard yang licik, ahli ilusi dan sihir hijau.",
+    "en": "The cunning prince of Asgard, master of illusion and green magic."
+  },
+  "energi": {
+    "utama": "#3fe0a0",
+    "kedua": "#ffd36e"
+  },
+  "kemunculan": "lipatan",
+  "video": {
+    "berkas": "avengers/loki.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/loki-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/loki.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 48.6–54.6)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "scarlet-witch",
+  "urutan": 22,
+  "nama": "Scarlet Witch",
+  "gelar": {
+    "id": "Wanda Maximoff",
+    "en": "Wanda Maximoff"
+  },
+  "tentang": {
+    "id": "Pengendali sihir kekacauan merah yang bisa mengubah kenyataan.",
+    "en": "The wielder of red chaos magic who can rewrite reality."
+  },
+  "energi": {
+    "utama": "#ff2d55",
+    "kedua": "#ff8aa8"
+  },
+  "kemunculan": "gelombang",
+  "video": {
+    "berkas": "avengers/scarlet-witch.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/scarlet-witch-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/scarlet-witch.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 72.8–78.9)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

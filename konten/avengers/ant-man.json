@@ -1,0 +1,36 @@
+{
+  "id": "ant-man",
+  "urutan": 26,
+  "nama": "Ant-Man",
+  "gelar": {
+    "id": "Scott Lang",
+    "en": "Scott Lang"
+  },
+  "tentang": {
+    "id": "Pahlawan yang mengecil sampai seukuran semut dan membesar seketika.",
+    "en": "The hero who shrinks to the size of an ant and grows back in an instant."
+  },
+  "energi": {
+    "utama": "#ff4b4b",
+    "kedua": "#c8ced6"
+  },
+  "kemunculan": "pasir",
+  "video": {
+    "berkas": "avengers/ant-man.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/ant-man-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/ant-man.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 97.1–103.2)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

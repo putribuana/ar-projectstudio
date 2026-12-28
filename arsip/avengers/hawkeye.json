@@ -1,0 +1,35 @@
+{
+  "id": "hawkeye",
+  "urutan": 19,
+  "nama": "Hawkeye",
+  "gelar": {
+    "id": "Clint Barton",
+    "en": "Clint Barton"
+  },
+  "tentang": {
+    "id": "Pemanah jitu yang tak pernah meleset, anggota Avengers tanpa kekuatan super.",
+    "en": "The archer who never misses, an Avenger without superpowers."
+  },
+  "energi": {
+    "utama": "#b388ff",
+    "kedua": "#f4f8ff"
+  },
+  "kemunculan": "tunas",
+  "video": {
+    "berkas": "avengers/hawkeye.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "gambar": "avengers/hawkeye-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/hawkeye.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 54.6–60.7)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong, dipangkas ke tengah, dan dikecilkan dengan ffmpeg; gambar diam diambil dari bingkai klip; isi tidak diubah"
+  },
+  "aktif": true
+}

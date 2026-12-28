@@ -1,0 +1,36 @@
+{
+  "id": "black-widow",
+  "urutan": 21,
+  "nama": "Black Widow",
+  "gelar": {
+    "id": "Natasha Romanoff",
+    "en": "Natasha Romanoff"
+  },
+  "tentang": {
+    "id": "Mata-mata ulung dengan tongkat listrik dan ketangkasan tanpa tanding.",
+    "en": "The master spy with electric batons and unmatched agility."
+  },
+  "energi": {
+    "utama": "#4fa3ff",
+    "kedua": "#ff7a3d"
+  },
+  "kemunculan": "pasir",
+  "video": {
+    "berkas": "avengers/black-widow.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/black-widow-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/black-widow.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 66.8–72.8)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "winter-soldier",
+  "urutan": 25,
+  "nama": "Winter Soldier",
+  "gelar": {
+    "id": "Bucky Barnes",
+    "en": "Bucky Barnes"
+  },
+  "tentang": {
+    "id": "Sahabat Steve Rogers berlengan logam, bekas pembunuh bayaran yang kembali ke jalan benar.",
+    "en": "Steve Rogers' metal-armed friend, a former assassin who found his way back."
+  },
+  "energi": {
+    "utama": "#9fb4c9",
+    "kedua": "#ff4b5c"
+  },
+  "kemunculan": "sapuan",
+  "video": {
+    "berkas": "avengers/winter-soldier.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "gambar": "avengers/winter-soldier-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/winter-soldier.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 91.0–97.1)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong, dipangkas ke tengah, dan dikecilkan dengan ffmpeg; gambar diam diambil dari bingkai klip; isi tidak diubah"
+  },
+  "aktif": true
+}

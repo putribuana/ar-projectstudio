@@ -1,0 +1,36 @@
+{
+  "id": "spider-man",
+  "urutan": 14,
+  "nama": "Iron Spider",
+  "gelar": {
+    "id": "Peter Parker",
+    "en": "Peter Parker"
+  },
+  "tentang": {
+    "id": "Manusia laba-laba dengan zirah nano berkaki mekanik buatan Stark.",
+    "en": "The web-slinger in Stark-built nano armour with mechanical legs."
+  },
+  "energi": {
+    "utama": "#ff3b3b",
+    "kedua": "#ffd24a"
+  },
+  "kemunculan": "lipatan",
+  "video": {
+    "berkas": "avengers/spider-man.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/spider-man-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/spider-man.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 24.3–30.4)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

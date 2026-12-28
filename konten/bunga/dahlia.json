@@ -1,0 +1,27 @@
+{
+  "id": "dahlia",
+  "urutan": 5,
+  "nama": "Dahlia",
+  "gelar": { "id": "Dahlia pinnata", "en": "Dahlia pinnata" },
+  "tentang": {
+    "id": "Ratusan kelopak tergulung tersusun dalam spiral emas. Bunga nasional Meksiko.",
+    "en": "Hundreds of rolled petals arranged in a golden spiral. The national flower of Mexico."
+  },
+  "energi": { "utama": "#FF7A3D", "kedua": "#FF2E88" },
+  "kemunculan": "tunas",
+  "animasi": {
+    "diam": "Idle",
+    "mekar": { "klip": "Pusaran", "nama": { "id": "Pusaran", "en": "Whirl" } }
+  },
+  "model": { "desktop": "dahlia.d.glb", "ponsel": "dahlia.m.glb" },
+  "gambar": "dahlia.webp",
+  "lisensi": {
+    "pemilik": "Pemilik proyek Flowgram Project",
+    "jenis": "milik-sendiri",
+    "sumber": "scripts/bunga/dahlia.mjs",
+    "bukti": "scripts/bunga/dahlia.mjs",
+    "diperiksa": "2026-12-26",
+    "pemakaianAI": "Bentuk dan kode pembuat model ditulis dengan bantuan AI"
+  },
+  "aktif": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "captain-america",
+  "urutan": 11,
+  "nama": "Captain America",
+  "gelar": {
+    "id": "Steve Rogers",
+    "en": "Steve Rogers"
+  },
+  "tentang": {
+    "id": "Prajurit super dengan perisai vibranium, pemimpin para Avengers.",
+    "en": "The super-soldier with the vibranium shield, leader of the Avengers."
+  },
+  "energi": {
+    "utama": "#3b6cff",
+    "kedua": "#ff4b5c"
+  },
+  "kemunculan": "pasir",
+  "video": {
+    "berkas": "avengers/captain-america.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/captain-america-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/captain-america.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 6.1–12.2)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

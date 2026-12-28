@@ -1,0 +1,27 @@
+{
+  "id": "sakura",
+  "urutan": 4,
+  "nama": "Sakura",
+  "gelar": { "id": "Prunus serrulata", "en": "Prunus serrulata" },
+  "tentang": {
+    "id": "Mekar serentak lalu gugur dalam sepekan. Lambang keindahan yang fana di Jepang.",
+    "en": "Blooms all at once, then falls within a week. Japan's symbol of fleeting beauty."
+  },
+  "energi": { "utama": "#FFB7CF", "kedua": "#FF5E9C" },
+  "kemunculan": "pasir",
+  "animasi": {
+    "diam": "Idle",
+    "mekar": { "klip": "HujanKelopak", "nama": { "id": "Hujan Kelopak", "en": "Petal Rain" } }
+  },
+  "model": { "desktop": "sakura.d.glb", "ponsel": "sakura.m.glb" },
+  "gambar": "sakura.webp",
+  "lisensi": {
+    "pemilik": "Pemilik proyek Flowgram Project",
+    "jenis": "milik-sendiri",
+    "sumber": "scripts/bunga/sakura.mjs",
+    "bukti": "scripts/bunga/sakura.mjs",
+    "diperiksa": "2026-12-26",
+    "pemakaianAI": "Bentuk dan kode pembuat model ditulis dengan bantuan AI"
+  },
+  "aktif": true
+}

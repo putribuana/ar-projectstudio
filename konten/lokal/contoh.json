@@ -1,0 +1,11 @@
+{
+  "id": "contoh",
+  "urutan": 20,
+  "nama": "Contoh",
+  "gelar": { "id": "Model percobaan", "en": "Test model" },
+  "tentang": { "id": "GLB dari luar untuk dicoba di localhost. Ganti nama berkas di `model.berkas`.", "en": "External GLB to try on localhost. Change the file name in `model.berkas`." },
+  "energi": { "utama": "#9FB4FF", "kedua": "#7A5CFF" },
+  "kemunculan": "gelombang",
+  "model": { "berkas": "contoh.glb", "putar": [0, 0, 0] },
+  "sumber": ""
+}

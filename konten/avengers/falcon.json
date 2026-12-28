@@ -1,0 +1,36 @@
+{
+  "id": "falcon",
+  "urutan": 20,
+  "nama": "Falcon",
+  "gelar": {
+    "id": "Sam Wilson",
+    "en": "Sam Wilson"
+  },
+  "tentang": {
+    "id": "Penerbang bersayap mekanik yang kelak mewarisi perisai Captain America.",
+    "en": "The winged flyer who later inherits the Captain America shield."
+  },
+  "energi": {
+    "utama": "#4b7bff",
+    "kedua": "#ff5e5e"
+  },
+  "kemunculan": "sapuan",
+  "video": {
+    "berkas": "avengers/falcon.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/falcon-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/falcon.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 60.7–66.8)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

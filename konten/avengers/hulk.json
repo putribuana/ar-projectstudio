@@ -1,0 +1,36 @@
+{
+  "id": "hulk",
+  "urutan": 13,
+  "nama": "Hulk",
+  "gelar": {
+    "id": "Bruce Banner",
+    "en": "Bruce Banner"
+  },
+  "tentang": {
+    "id": "Ilmuwan yang berubah menjadi raksasa hijau berkekuatan tanpa batas saat marah.",
+    "en": "A scientist who turns into a green giant of limitless strength when angry."
+  },
+  "energi": {
+    "utama": "#5fe84a",
+    "kedua": "#b8ff9a"
+  },
+  "kemunculan": "tunas",
+  "video": {
+    "berkas": "avengers/hulk.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/hulk-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/hulk.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 18.2–24.3)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

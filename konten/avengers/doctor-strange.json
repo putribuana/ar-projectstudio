@@ -1,0 +1,36 @@
+{
+  "id": "doctor-strange",
+  "urutan": 15,
+  "nama": "Doctor Strange",
+  "gelar": {
+    "id": "Stephen Strange",
+    "en": "Stephen Strange"
+  },
+  "tentang": {
+    "id": "Penyihir Agung yang membuka portal dan melipat ruang dengan mantra.",
+    "en": "The Sorcerer Supreme who opens portals and folds space with his spells."
+  },
+  "energi": {
+    "utama": "#ff9a2e",
+    "kedua": "#ffd66b"
+  },
+  "kemunculan": "sapuan",
+  "video": {
+    "berkas": "avengers/doctor-strange.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/doctor-strange-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/doctor-strange.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 30.4–36.4)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

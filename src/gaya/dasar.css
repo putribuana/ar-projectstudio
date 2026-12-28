@@ -1,0 +1,21 @@
+:root {
+  --dasar: #070b14; --teks: #eaf2ff; --teks2: #b4c2da; --garis: rgb(234 242 255 / .2); --panel: rgb(7 11 20 / .84);
+  --energi: #eaf2ff; --energi2: #7a5cff; --tepi: clamp(16px, 2.4vw, 36px);
+  /* Tepi aman: takik (notch) dan garis beranda di ponsel; nol di layar biasa. */
+  --aman-atas: env(safe-area-inset-top, 0px); --aman-bawah: env(safe-area-inset-bottom, 0px); --aman-kiri: env(safe-area-inset-left, 0px); --aman-kanan: env(safe-area-inset-right, 0px);
+  --tepi-atas: calc(var(--tepi) + var(--aman-atas)); --tepi-bawah: calc(var(--tepi) + var(--aman-bawah)); --tepi-kiri: calc(var(--tepi) + var(--aman-kiri)); --tepi-kanan: calc(var(--tepi) + var(--aman-kanan));
+  --judul: 'Jost Variable', 'Century Gothic', sans-serif; --isi: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--dasar); color: var(--teks); overflow: hidden; }
+body { font: 400 1rem/1.5 var(--isi); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, dl, dd, ul, fieldset { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--judul); font-weight: 500; text-wrap: balance; }
+ul { list-style: none; } fieldset { border: 0; min-width: 0; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; } button:disabled { cursor: default; opacity: .4; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--energi); outline-offset: 3px; }
+.ikon { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+#app { position: fixed; inset: 0; isolation: isolate; }

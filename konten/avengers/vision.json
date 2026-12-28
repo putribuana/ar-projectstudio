@@ -1,0 +1,36 @@
+{
+  "id": "vision",
+  "urutan": 24,
+  "nama": "Vision",
+  "gelar": {
+    "id": "Permata Pikiran",
+    "en": "The Mind Stone"
+  },
+  "tentang": {
+    "id": "Android sintetis bertenaga Batu Pikiran, tenang dan bijak.",
+    "en": "The synthetic android powered by the Mind Stone, calm and wise."
+  },
+  "energi": {
+    "utama": "#ffd34d",
+    "kedua": "#4de3c0"
+  },
+  "kemunculan": "tunas",
+  "video": {
+    "berkas": "avengers/vision.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/vision-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/vision.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 85.0–91.0)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

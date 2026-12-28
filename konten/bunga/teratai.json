@@ -1,0 +1,27 @@
+{
+  "id": "teratai",
+  "urutan": 1,
+  "nama": "Teratai",
+  "gelar": { "id": "Nelumbo nucifera", "en": "Nelumbo nucifera" },
+  "tentang": {
+    "id": "Mekar bersih di atas air berlumpur. Lambang kesucian dan kebangkitan di Asia.",
+    "en": "Blooms clean above muddy water. A symbol of purity and renewal across Asia."
+  },
+  "energi": { "utama": "#FF8FC2", "kedua": "#FFD36E" },
+  "kemunculan": "gelombang",
+  "animasi": {
+    "diam": "Idle",
+    "mekar": { "klip": "MekarFajar", "nama": { "id": "Mekar Fajar", "en": "Dawn Bloom" } }
+  },
+  "model": { "desktop": "teratai.d.glb", "ponsel": "teratai.m.glb" },
+  "gambar": "teratai.webp",
+  "lisensi": {
+    "pemilik": "Pemilik proyek Flowgram Project",
+    "jenis": "milik-sendiri",
+    "sumber": "scripts/bunga/teratai.mjs",
+    "bukti": "scripts/bunga/teratai.mjs",
+    "diperiksa": "2026-12-26",
+    "pemakaianAI": "Bentuk dan kode pembuat model ditulis dengan bantuan AI"
+  },
+  "aktif": true
+}

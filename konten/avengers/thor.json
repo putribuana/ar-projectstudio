@@ -1,0 +1,36 @@
+{
+  "id": "thor",
+  "urutan": 12,
+  "nama": "Thor",
+  "gelar": {
+    "id": "Dewa Petir",
+    "en": "God of Thunder"
+  },
+  "tentang": {
+    "id": "Pangeran Asgard yang memanggil petir dengan palu dan kapaknya.",
+    "en": "The prince of Asgard who summons lightning with hammer and axe."
+  },
+  "energi": {
+    "utama": "#7ad7ff",
+    "kedua": "#f4f8ff"
+  },
+  "kemunculan": "gelombang",
+  "video": {
+    "berkas": "avengers/thor.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/thor-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/thor.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 12.2–18.2)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

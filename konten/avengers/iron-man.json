@@ -1,0 +1,36 @@
+{
+  "id": "iron-man",
+  "urutan": 10,
+  "nama": "Iron Man",
+  "gelar": {
+    "id": "Tony Stark",
+    "en": "Tony Stark"
+  },
+  "tentang": {
+    "id": "Penemu jenius berbaju zirah merah-emas bertenaga reaktor busur.",
+    "en": "A genius inventor in red-and-gold armour powered by an arc reactor."
+  },
+  "energi": {
+    "utama": "#ff3b2f",
+    "kedua": "#ffc83d"
+  },
+  "kemunculan": "sapuan",
+  "video": {
+    "berkas": "avengers/iron-man.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/iron-man-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/iron-man.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 0.0–6.1)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

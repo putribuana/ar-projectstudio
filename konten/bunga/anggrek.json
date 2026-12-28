@@ -1,0 +1,27 @@
+{
+  "id": "anggrek",
+  "urutan": 3,
+  "nama": "Anggrek Bulan",
+  "gelar": { "id": "Phalaenopsis amabilis", "en": "Phalaenopsis amabilis" },
+  "tentang": {
+    "id": "Puspa pesona Indonesia: bunga putih berbibir magenta yang mengapung di tangkai melengkung, seperti kawanan kupu-kupu.",
+    "en": "Indonesia's flower of charm: white blooms with magenta lips floating along an arching spike, like a flight of moths."
+  },
+  "energi": { "utama": "#F6F0FF", "kedua": "#D64BD1" },
+  "kemunculan": "lipatan",
+  "animasi": {
+    "diam": "Idle",
+    "mekar": { "klip": "KepakKupu", "nama": { "id": "Kepak Kupu", "en": "Moth Flutter" } }
+  },
+  "model": { "desktop": "anggrek.d.glb", "ponsel": "anggrek.m.glb" },
+  "gambar": "anggrek.webp",
+  "lisensi": {
+    "pemilik": "Pemilik proyek Flowgram Project",
+    "jenis": "milik-sendiri",
+    "sumber": "scripts/bunga/anggrek.mjs",
+    "bukti": "scripts/bunga/anggrek.mjs",
+    "diperiksa": "2026-12-26",
+    "pemakaianAI": "Bentuk dan kode pembuat model ditulis dengan bantuan AI"
+  },
+  "aktif": true
+}

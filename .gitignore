@@ -1,0 +1,13 @@
+node_modules
+dist
+public/mediapipe
+konten/lokal/*.glb
+
+.vercel
+.env*
+
+# Video sumber: besar dan berhak cipta, tidak ikut ke repo
+referensi video*/
+referensi.mp4
+.claude
+*.log

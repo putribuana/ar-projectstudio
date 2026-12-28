@@ -1,0 +1,36 @@
+{
+  "id": "thanos",
+  "urutan": 17,
+  "nama": "Thanos",
+  "gelar": {
+    "id": "Sang Titan Gila",
+    "en": "The Mad Titan"
+  },
+  "tentang": {
+    "id": "Titan pemburu Batu Keabadian dengan Sarung Tangan Infinity.",
+    "en": "The titan who hunts the Infinity Stones with the Infinity Gauntlet."
+  },
+  "energi": {
+    "utama": "#c7a1ff",
+    "kedua": "#ffd36e"
+  },
+  "kemunculan": "gelombang",
+  "video": {
+    "berkas": "avengers/thanos.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/thanos-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/thanos.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 42.5–48.6)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}

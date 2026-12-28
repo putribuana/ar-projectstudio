@@ -1,0 +1,27 @@
+{
+  "id": "mawar",
+  "urutan": 2,
+  "nama": "Mawar",
+  "gelar": { "id": "Rosa × hybrida", "en": "Rosa × hybrida" },
+  "tentang": {
+    "id": "Ratu segala bunga: kelopak merah tua berlapis spiral, lambang cinta dan keberanian.",
+    "en": "The queen of flowers: crimson petals layered in a spiral, a symbol of love and courage."
+  },
+  "energi": { "utama": "#FF3B5C", "kedua": "#FFB3C7" },
+  "kemunculan": "sapuan",
+  "animasi": {
+    "diam": "Idle",
+    "mekar": { "klip": "MekarMerah", "nama": { "id": "Mekar Merah", "en": "Crimson Bloom" } }
+  },
+  "model": { "desktop": "mawar.d.glb", "ponsel": "mawar.m.glb" },
+  "gambar": "mawar.webp",
+  "lisensi": {
+    "pemilik": "Pemilik proyek Flowgram Project",
+    "jenis": "milik-sendiri",
+    "sumber": "scripts/bunga/mawar.mjs",
+    "bukti": "scripts/bunga/mawar.mjs",
+    "diperiksa": "2026-12-26",
+    "pemakaianAI": "Bentuk dan kode pembuat model ditulis dengan bantuan AI"
+  },
+  "aktif": true
+}

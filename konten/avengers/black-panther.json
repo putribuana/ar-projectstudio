@@ -1,0 +1,36 @@
+{
+  "id": "black-panther",
+  "urutan": 16,
+  "nama": "Black Panther",
+  "gelar": {
+    "id": "T'Challa",
+    "en": "T'Challa"
+  },
+  "tentang": {
+    "id": "Raja Wakanda dalam balutan vibranium berkilau ungu.",
+    "en": "The king of Wakanda in a vibranium suit that glows purple."
+  },
+  "energi": {
+    "utama": "#b26bff",
+    "kedua": "#d9b8ff"
+  },
+  "kemunculan": "pasir",
+  "video": {
+    "berkas": "avengers/black-panther.mp4",
+    "lebar": 960,
+    "tinggi": 540,
+    "masker": true,
+    "gambar": "avengers/black-panther-diam.jpg",
+    "detikDiam": 0
+  },
+  "gambar": "avengers/black-panther.jpg",
+  "lisensi": {
+    "pemilik": "Marvel Studios / The Walt Disney Company (karakter); klip dari kanal YouTube 3D Holo Space",
+    "jenis": "hak-cipta-pihak-ketiga",
+    "sumber": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4",
+    "bukti": "3D HOLO SPACE_ ULTIMATE AVENGERS - EPIC NEON GLOW! 🛡️⚡ DIY Smartphone.mp4 (detik 36.4–42.5)",
+    "diperiksa": "2026-12-27",
+    "pemakaianAI": "Klip dipotong dan dikecilkan dengan ffmpeg; siluet tubuh dibuat dengan model pemisah latar BiRefNet; gambar diam diambil dari bingkai klip"
+  },
+  "aktif": true
+}
